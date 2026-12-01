@@ -22,7 +22,8 @@ Simula los botones **atrás** y **adelante** de un navegador usando **pilas**.
 ```
 src/
 ├── HistorialNavegacion.java   # lógica (pilas)
-└── Main.java                  # menú de consola
+├── VentanaHistorial.java      # interfaz gráfica (Swing)
+└── Main.java                  # punto de entrada, abre la ventana
 ```
 
 ## Compilar y ejecutar (JDK 8 o superior)
@@ -30,6 +31,12 @@ src/
 javac -d out src/*.java
 java -cp out Main
 ```
+
+## Uso de la ventana
+- Escribe una URL y pulsa **Visitar** (o Enter).
+- Botones **← Atrás** / **Adelante →** (se deshabilitan si no hay a dónde ir).
+- La página actual se muestra arriba; el historial completo, en la lista.
+- **Limpiar historial** borra pilas y registro.
 
 ## Ejemplo
 ```
